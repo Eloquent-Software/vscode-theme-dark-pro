@@ -1,0 +1,8 @@
+node_modules
+*.vsix
+.gitattributes
+.vscode
+dist
+CHANGELOG.md
+LICENSE
+vscode-extension-quickstart.md
