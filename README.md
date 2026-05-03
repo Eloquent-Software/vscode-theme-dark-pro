@@ -9,7 +9,7 @@ Carefully tuned for **JavaScript / TypeScript, React (JSX/TSX), PHP, Blade, HTML
 [![Rating](https://img.shields.io/visual-studio-marketplace/r/Eloquent-Software.eloquent-dark-pro?color=98c379)](https://marketplace.visualstudio.com/items?itemName=Eloquent-Software.eloquent-dark-pro&ssr=false#review-details)
 [![License](https://img.shields.io/badge/license-MIT-c678dd)](LICENSE)
 
-![Eloquent Dark Pro Preview](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/master/screenshots/features-collective.png)
+![Eloquent Dark Pro Preview](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/main/screenshots/features-collective.png)
 
 ## Install
 
@@ -22,19 +22,19 @@ Carefully tuned for **JavaScript / TypeScript, React (JSX/TSX), PHP, Blade, HTML
 ## Screenshots
 
 ### React / JSX
-![JSX](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/master/screenshots/jsx.png)
+![JSX](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/main/screenshots/jsx.png)
 
 ### PHP & Comments
-![PHP and comments](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/master/screenshots/php-and-comments.png)
+![PHP and comments](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/main/screenshots/php-and-comments.png)
 
 ### Blade Templates
-![Blade](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/master/screenshots/blade.png)
+![Blade](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/main/screenshots/blade.png)
 
 ### Classes
-![Classes](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/master/screenshots/classes.png)
+![Classes](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/main/screenshots/classes.png)
 
 ### Functions
-![Functions](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/master/screenshots/functions.png)
+![Functions](https://raw.githubusercontent.com/Eloquent-Software/vscode-theme-dark-pro/main/screenshots/functions.png)
 
 ## Highlights
 
