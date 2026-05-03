@@ -1,9 +1,9 @@
 {
-  "name": "eloquent-dark-pro",
+  "name": "hani-dark-pro",
   "displayName": "Eloquent Dark Pro",
   "description": "A refined dark theme based on Atom One Dark — tuned for long coding sessions, with carefully balanced contrast for JS/TS, JSX, PHP, Blade, and modern web stacks.",
-  "version": "1.0.0",
-  "publisher": "Eloquent-Software",
+  "version": "1.0.1",
+  "publisher": "HFA-NYC",
   "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": {
